@@ -1,4 +1,4 @@
-# Trustpilot Fetcher — Export Trustpilot Reviews Easily and Free
+# Export Trustpilot Reviews Easily and Free
 
 <img width="496" height="194" alt="image" src="https://github.com/user-attachments/assets/e0a23942-c599-4ba1-94c0-a8e784ff7ec8" />
 
